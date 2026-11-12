@@ -598,7 +598,7 @@ PRINT_END
 | Hotend          | Dragon High Flow               |
 | Extruder        | Clockwork 2 (CW2)              |
 | Probe           | Voron TAP                      |
-| X/Y motors      | Formbot kit (run_current 1.1A) |
+| X/Y motors      | Formbot kit (run_current 1.0A) |
 | Z motors        | 4× (run_current 1.0A)          |
 | Accelerometer   | ADXL345 on EBBCan              |
 | Display         | BTT mini12864                  |
